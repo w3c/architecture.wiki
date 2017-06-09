@@ -6,7 +6,8 @@ no errata citation
 
 1999-11-16
 [XML Path Language (XPath) Version 1.0](http://www.w3.org/TR/1999/REC-xpath-19991116)<br>
-Sotd 2016-10 "no further maintenance is planned for this document"
+Sotd 2016-10 "no further maintenance is planned for this document"<br>
+[errata page](https://www.w3.org/1999/11/REC-xpath-19991116-errata/) last updated 2005-11.  The most recent errata are dated 2005.
 
 1999-12-24
 [HTML 4.01 Specification](http://www.w3.org/TR/1999/REC-html401-19991224)<br>
