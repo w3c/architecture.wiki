@@ -1,4 +1,4 @@
-# [#6 - Maintenance of Recommendations](https://github.com/w3c/architecture/issues/6)
+# [#6](https://github.com/w3c/architecture/issues/6) - Maintenance of Recommendations
 
 1997-01-14
 [HTML 3.2 Reference Specification](http://www.w3.org/TR/REC-html32-19970114)<br>
