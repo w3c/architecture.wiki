@@ -39,7 +39,7 @@ Shared [DOM2 errata page](https://www.w3.org/2000/11/DOM-Level-2-errata) last up
 
 2013-02-21
 [Selectors API Level 1](http://www.w3.org/TR/2013/REC-selectors-api-20130221/)<br>
-[errata page](https://dev.w3.org/2006/webapi/selectors-api/errata/errata-l1.html) is empty.
+[errata page](https://dev.w3.org/2006/webapi/selectors-api/errata/errata-l1.html) is empty, last updated 2013-02.
 
 2013-03-28
 [Role Attribute 1.0](http://www.w3.org/TR/2013/REC-role-attribute-20130328/)<br>
