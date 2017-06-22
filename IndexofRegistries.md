@@ -6,6 +6,8 @@ status: informal, not guaranteed to be complete
 
 ### Registries contained within a W3C Recommendation
 
+[XSD](https://www.w3.org/TR/xmlschema11-2/) : [Datatypes](https://www.w3.org/TR/xmlschema11-2/#built-in-datatypes) - defines built-in datatypes for the [XML Schema Definition Language](http://www.w3.org/TR/xmlschema11-2/).
+
 ### Registries referenced from a W3C Recommendation
 
 [Microformats2](http://microformats.org/wiki/microformats2) - a vocabulary set from which [one item is referenced normatively](https://www.w3.org/TR/micropub/#bib-h-entry) by [Micropub](https://www.w3.org/TR/micropub/).  Maintained by the community.
