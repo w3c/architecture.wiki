@@ -14,9 +14,9 @@ status: informal, not guaranteed to be complete
 
 [DCMI Metadata Terms](http://dublincore.org/documents/2010/10/11/dcmi-terms/) - a vocabulary set defining a variety of terms.  [Referenced normatively](https://www.w3.org/TR/ldp/#bib-DC-TERMS) by [LDP](https://www.w3.org/TR/ldp/).  Maintained by the [Dublin Core Metadata Initiative](http://dublincore.org/).
 
-[MSE Byte Stream Formats](https://www.w3.org/TR/mse-byte-stream-format-registry/) - a name registry [referenced ?normatively?](https://www.w3.org/TR/media-source/#byte-stream-format-specs) by [MSE](https://www.w3.org/TR/media-source/) mapping mime types to the specification describing each format.  Implemented as a Working Group Note with a public mail archive to propose additions.
-
 [Microformats2](http://microformats.org/wiki/microformats2) - a vocabulary set from which [one item is referenced normatively](https://www.w3.org/TR/micropub/#bib-h-entry) by [Micropub](https://www.w3.org/TR/micropub/).  Maintained by the community.
+
+[MSE Byte Stream Formats](https://www.w3.org/TR/mse-byte-stream-format-registry/) - a name registry [referenced ?normatively?](https://www.w3.org/TR/media-source/#byte-stream-format-specs) by [MSE](https://www.w3.org/TR/media-source/) mapping mime types to the specification describing each format.  Implemented as a Working Group Note with a public mail archive to propose additions.
 
 [RDFa Core Initial Context](https://www.w3.org/2011/rdfa-context/rdfa-1.1) - predefined (namespace) prefixes, with values used in [HTML+RDFa](https://www.w3.org/TR/html-rdfa/).
 
