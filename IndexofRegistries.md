@@ -24,7 +24,7 @@ status: informal, not guaranteed to be complete
 
 [HTML 5.2](https://www.w3.org/TR/html52/) : [Link Types](https://www.w3.org/TR/html52/links.html#allowed-keywords-and-their-meanings) - a name registry, spec contains the definition.  Spec also cites [HTML5 link type extensions](http://microformats.org/wiki/existing-rel-values#HTML5_link_type_extensions); a community-maintained resource defining additional relations with status _proposed_ | _ratified_ | _discontinued_ as well as some "brainstorming".  Absolute URLs are also permitted explicitly (without registration).
 
-[Permissions API](https://www.w3.org/TR/permissions/) : [Permission Registry](https://w3c.github.io/permissions/#permission-registry) - a name registry, spec cites the W3C (Rec-track) document providing the (normative) definition of each name.
+[Permissions API](https://www.w3.org/TR/permissions/) : [Permission Registry](https://www.w3.org/TR/permissions/#permission-registry) - a name registry, spec cites the W3C (Rec-track) document providing the (normative) definition of each name.
 
 Web Payments [Payment Method Identifiers](https://www.w3.org/TR/payment-method-id/) - defers to individual W3C payment method specifications (e.g. [Basic Card Payment](https://www.w3.org/TR/payment-method-basic-card/)) for simple strings.  Absolute URLs are also permitted explicitly (without registration).
 
