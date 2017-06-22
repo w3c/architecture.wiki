@@ -8,7 +8,7 @@ status: informal, not guaranteed to be complete
 
 ### Registries referenced from a W3C Recommendation
 
-[Microformats2](http://microformats.org/wiki/microformats2) - a vocabulary set from which [one item is normatively referenced](https://www.w3.org/TR/micropub/#bib-h-entry) by [Micropub](https://www.w3.org/TR/micropub/).  Maintained by the community.
+[Microformats2](http://microformats.org/wiki/microformats2) - a vocabulary set from which [one item is referenced normatively](https://www.w3.org/TR/micropub/#bib-h-entry) by [Micropub](https://www.w3.org/TR/micropub/).  Maintained by the community.
 
 [RDFa Core Initial Context](https://www.w3.org/2011/rdfa-context/rdfa-1.1) - predefined (namespace) prefixes, with values used in [HTML+RDFa](https://www.w3.org/TR/html-rdfa/).
 
