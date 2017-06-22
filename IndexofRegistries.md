@@ -24,6 +24,10 @@ Web Payments [Payment Method Identifiers](https://www.w3.org/TR/payment-method-i
 
 ### Registries referenced from a W3C Recommendation-track document
 
+EME [Initialization Data Format](https://www.w3.org/TR/eme-initdata-registry/) - a name registry referenced informatively by [EME](https://www.w3.org/TR/encrypted-media/) citing the specification describing each name.  Implemented as a Working Group Note with a public mail archive to propose additions.
+
+EME [Stream Format](https://www.w3.org/TR/eme-stream-registry/) - a name registry referenced informatively by [EME](https://www.w3.org/TR/encrypted-media/) citing the specification describing each name.  Implemented as a Working Group Note with a public mail archive to propose additions.
+
 Web Payments [Card Network Identifiers](https://www.w3.org/Payments/card-network-ids) - enumerates short strings, no definition provided.  The registry is maintained by the Working Group.  Referenced ?normatively? by [Basic Card Payment supported networks](https://www.w3.org/TR/payment-method-basic-card/#dfn-supportednetworks).
 
 ## Registries in Incubation
