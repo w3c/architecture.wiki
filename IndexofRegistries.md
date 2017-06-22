@@ -10,7 +10,7 @@ status: informal, not guaranteed to be complete
 
 ### Registries referenced from a W3C Recommendation
 
-[DCMI Metadata Terms](http://dublincore.org/documents/2010/10/11/dcmi-terms/) - a vocabulary set defining a variety of terms.  [Referenced normatively](https://www.w3.org/TR/ldp/#bib-DC-TERMS) by [LDP](https://www.w3.org/TR/ldp/).
+[DCMI Metadata Terms](http://dublincore.org/documents/2010/10/11/dcmi-terms/) - a vocabulary set defining a variety of terms.  [Referenced normatively](https://www.w3.org/TR/ldp/#bib-DC-TERMS) by [LDP](https://www.w3.org/TR/ldp/).  Maintained by the [Dublin Core Metadata Initiative](http://dublincore.org/).
 
 [Microformats2](http://microformats.org/wiki/microformats2) - a vocabulary set from which [one item is referenced normatively](https://www.w3.org/TR/micropub/#bib-h-entry) by [Micropub](https://www.w3.org/TR/micropub/).  Maintained by the community.
 
