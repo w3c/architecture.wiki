@@ -2,6 +2,8 @@
 
 status: informal, not guaranteed to be complete
 
+**registry** _noun_ : a place where official records are kept
+
 ## Normative Registries
 
 ### Registries contained within a W3C Recommendation
