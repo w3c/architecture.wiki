@@ -6,7 +6,7 @@ status: informal, not guaranteed to be complete
 
 ### Registries contained within a W3C Recommendation
 
-[XSD](https://www.w3.org/TR/xmlschema11-2/) : [Datatypes](https://www.w3.org/TR/xmlschema11-2/#built-in-datatypes) - defines built-in datatypes for the [XML Schema Definition Language](http://www.w3.org/TR/xmlschema11-2/).
+[XSD](https://www.w3.org/TR/xmlschema11-2/) : [Datatypes](https://www.w3.org/TR/xmlschema11-2/#built-in-datatypes) - defines built-in datatypes for the [XML Schema Definition Language](http://www.w3.org/TR/xmlschema11-2/).  Referenced normatively referenced by several W3C Recommendations.
 
 ### Registries referenced from a W3C Recommendation
 
